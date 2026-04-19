@@ -2,6 +2,8 @@
 
 使用 NetworkX 計算多項中心性指標，建立節點特徵矩陣（X matrix），並透過社群偵測與熱力圖進行視覺化分析。
 
+![image](https://github.com/xuanxxx2002/network_centrality_features/blob/main/centrality_features.png)
+
 ## 分析內容
 
 | 指標 | 說明 |
